@@ -4,7 +4,7 @@ Seminarski rad iz kolegija **Napredne tehnike programiranja**
 Fakultet primijenjene matematike i informatike, Osijek
 
 **Autor:** Matej Jurec
-**Verzija Pythona:** 3.12
+**Verzija Pythona:** 3.13
 
 ## Opis teme
 
